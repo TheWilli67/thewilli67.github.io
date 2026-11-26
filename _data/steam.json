@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-25",
+ "updated": "2026-11-26",
  "games": [
   {
    "appid": 582010,
@@ -413,6 +413,16 @@
    ]
   },
   {
+   "appid": 2483190,
+   "name": "Forza Horizon 6",
+   "minutes": 535,
+   "last": 1795647781,
+   "ach": [
+    18,
+    57
+   ]
+  },
+  {
    "appid": 489830,
    "name": "The Elder Scrolls V: Skyrim Special Edition",
    "minutes": 507,
@@ -540,16 +550,6 @@
    "ach": [
     6,
     121
-   ]
-  },
-  {
-   "appid": 2483190,
-   "name": "Forza Horizon 6",
-   "minutes": 258,
-   "last": 1795611272,
-   "ach": [
-    13,
-    57
    ]
   },
   {
