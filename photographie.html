@@ -7,12 +7,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="William Hertrich · Galerie photo amateur, Canon EOS 600D">
+  <meta name="description" content="William Hertrich · Galerie photo amateur, Canon EOS 600D et Canon EOS R7">
   <link rel="canonical" href="https://thewilli67.github.io/photographie.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="William Hertrich">
   <meta property="og:title" content="William Hertrich · Photographie">
-  <meta property="og:description" content="William Hertrich · Galerie photo amateur, Canon EOS 600D">
+  <meta property="og:description" content="William Hertrich · Galerie photo amateur, Canon EOS 600D et Canon EOS R7">
   <meta property="og:url" content="https://thewilli67.github.io/photographie.html">
   <meta property="og:image" content="https://thewilli67.github.io/Images_photos/og-image.jpg">
   <meta property="og:image:width" content="1200">
@@ -245,7 +245,7 @@
       display: flex; align-items: center; justify-content: center;
     }
     .lightbox-img-wrap img {
-      max-width: 92vw; max-height: 80vh;
+      max-width: 92vw; max-height: 74vh;
       object-fit: contain;
       border-radius: 8px;
       box-shadow: 0 24px 80px rgba(0,0,0,.6);
@@ -256,6 +256,18 @@
     }
     .lightbox-caption h3 { font-size: 1rem; font-weight: 700; color: #f8fafc; }
     .lightbox-caption p  { font-size: .82rem; color: #94a3b8; margin-top: .2rem; }
+    .lightbox-caption .lightbox-exif {
+      display: flex; flex-wrap: wrap; justify-content: center; gap: .35rem .5rem;
+      margin-top: .65rem; max-width: 92vw;
+    }
+    .lightbox-exif span {
+      display: inline-flex; align-items: center; gap: .35rem;
+      padding: .18rem .6rem; border-radius: 100px;
+      background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.1);
+      color: #cbd5e1; font-size: .72rem; font-variant-numeric: tabular-nums;
+    }
+    .lightbox-exif .exif-camera { background: rgba(37,99,235,.14); border-color: rgba(37,99,235,.3); color: #93c5fd; }
+    .lightbox-exif i { font-size: .68rem; opacity: .8; }
     .lightbox-close {
       position: absolute; top: 1.25rem; right: 1.25rem;
       width: 42px; height: 42px;
@@ -336,14 +348,16 @@
       <span class="hero-eyebrow"><i class="fas fa-camera"></i> <span data-fr="Photographie amateure" data-en="Amateur photography">Photographie amateure</span></span>
       <h1 class="hero-title" data-fr="Ma galerie photo" data-en="My photo gallery">Ma galerie photo</h1>
       <p class="hero-sub"
-         data-fr="Quelques clichés dont je suis fier, capturés avec mon &lt;strong&gt;Canon EOS 600D&lt;/strong&gt;. Macro florale, faune, lumières nocturnes et compositions atmosphériques : autant de sujets qui m'apprennent à voir différemment."
-         data-en="A few shots I'm proud of, taken with my &lt;strong&gt;Canon EOS 600D&lt;/strong&gt;. Floral macro, wildlife, night lights and atmospheric compositions: subjects that teach me to see differently."
+         data-fr="Quelques clichés dont je suis fier : mes débuts au &lt;strong&gt;Canon EOS 600D&lt;/strong&gt;, et désormais au &lt;strong&gt;Canon EOS R7&lt;/strong&gt;, mon nouveau boîtier principal. Macro florale, faune, lumières nocturnes et compositions atmosphériques : autant de sujets qui m'apprennent à voir différemment."
+         data-en="A few shots I'm proud of: my early days with the &lt;strong&gt;Canon EOS 600D&lt;/strong&gt;, and now with the &lt;strong&gt;Canon EOS R7&lt;/strong&gt;, my new main camera. Floral macro, wildlife, night lights and atmospheric compositions: subjects that teach me to see differently."
          data-i18n-html>
-        Quelques clichés dont je suis fier, capturés avec mon <strong>Canon EOS 600D</strong>.
+        Quelques clichés dont je suis fier : mes débuts au <strong>Canon EOS 600D</strong>,
+        et désormais au <strong>Canon EOS R7</strong>, mon nouveau boîtier principal.
         Macro florale, faune, lumières nocturnes et compositions atmosphériques : autant de sujets
         qui m'apprennent à voir différemment.
       </p>
       <div class="hero-meta">
+        <span class="hero-chip"><i class="fas fa-camera"></i> Canon EOS R7</span>
         <span class="hero-chip"><i class="fas fa-camera-retro"></i> Canon EOS 600D</span>
         <span class="hero-chip" id="photo-count-chip" hidden><i class="fas fa-images"></i> <span id="photo-count"></span> photos</span>
         <a href="https://thewilli67.github.io/photographie-helper-Canon600D/" target="_blank" class="btn-cheatsheet no-script-execution">
@@ -379,6 +393,7 @@
     <div class="lightbox-caption">
       <h3 id="lb-title"></h3>
       <p id="lb-desc"></p>
+      <p class="lightbox-exif" id="lb-exif" hidden></p>
     </div>
     <p class="lightbox-counter" id="lb-counter"></p>
   </div>
@@ -457,7 +472,8 @@
             title: { fr: title, en: m.title_en || title },
             tags: { fr: m.tags || '', en: m.tags_en || m.tags || '' },
             desc: { fr: m.desc || '', en: m.desc_en || m.desc || '' },
-            alt: { fr: m.alt || title || 'Photo', en: m.alt_en || m.alt || title || 'Photo' }
+            alt: { fr: m.alt || title || 'Photo', en: m.alt_en || m.alt || title || 'Photo' },
+            exif: m
           };
         });
         if (!photos.length) {
@@ -526,6 +542,25 @@
       var lbTitle = document.getElementById('lb-title');
       var lbDesc = document.getElementById('lb-desc');
       var lbCounter = document.getElementById('lb-counter');
+      var lbExif = document.getElementById('lb-exif');
+
+      /* Réglages de prise de vue (_data/photos.yml) : seuls les champs renseignés s'affichent */
+      function renderExif(m) {
+        lbExif.textContent = '';
+        [
+          ['camera', 'fa-camera', 'exif-camera'], ['lens', 'fa-circle-dot'], ['focal', 'fa-arrows-left-right'], 
+          ['aperture', 'fa-circle-half-stroke'], ['shutter', 'fa-stopwatch'], ['iso', null]
+        ].forEach(function (f) {
+          var v = m[f[0]];
+          if (v === undefined || v === null || v === '') return;
+          var s = document.createElement('span');
+          if (f[2]) s.className = f[2];
+          if (f[1]) { var i = document.createElement('i'); i.className = 'fas ' + f[1]; i.setAttribute('aria-hidden', 'true'); s.appendChild(i); }
+          s.appendChild(document.createTextNode(f[0] === 'iso' ? 'ISO ' + v : String(v)));
+          lbExif.appendChild(s);
+        });
+        lbExif.hidden = !lbExif.childNodes.length;
+      }
       var current = 0;
       var lastFocus = null;
 
@@ -537,6 +572,7 @@
         lbImg.alt = p.alt[l] || p.alt.fr;
         lbTitle.textContent = p.title[l] || p.title.fr;
         lbDesc.textContent = p.desc[l] || p.desc.fr;
+        renderExif(p.exif);
         lbCounter.textContent = (idx + 1) + ' / ' + photos.length;
         lb.classList.add('open');
         document.body.style.overflow = 'hidden';

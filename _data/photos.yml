@@ -15,6 +15,8 @@
 #   tags  / tags_en  : petite ligne sous le titre (ex. « Faune · Nature »)
 #   desc  / desc_en  : description affichée dans la visionneuse
 #   alt   / alt_en   : texte alternatif (accessibilité)
+#   camera, lens, focal, aperture, shutter, iso : réglages de prise de vue, affichés
+#     dans la visionneuse (à recopier depuis l'original : l'Action retire les EXIF)
 #
 # L'ordre de ce fichier est l'ordre d'affichage. Les photos sans entrée s'affichent
 # ensuite, par ordre alphabétique de nom de fichier.
@@ -28,6 +30,7 @@ IMG_6466.JPG:
   desc_en: "A bunch of red roses: selective focus, natural bokeh"
   alt: "Roses rouges en fleur avec bokeh"
   alt_en: "Red roses in bloom with bokeh"
+  camera: "Canon EOS 600D"
 
 IMG_6191.JPG:
   title: "Mésange perchée"
@@ -38,6 +41,7 @@ IMG_6191.JPG:
   desc_en: "A great tit in a weeping willow: nature watching"
   alt: "Mésange charbonnière dans les branches"
   alt_en: "Great tit among the branches"
+  camera: "Canon EOS 600D"
 
 IMG_6455.JPG:
   title: "Clématite violette"
@@ -48,6 +52,7 @@ IMG_6455.JPG:
   desc_en: "Clematis in full bloom: macro shot in natural light"
   alt: "Fleur de clématite violette en gros plan"
   alt_en: "Close-up of a purple clematis flower"
+  camera: "Canon EOS 600D"
 
 IMG_6043.JPG:
   title: "Réverbère et cumulus"
@@ -58,6 +63,7 @@ IMG_6043.JPG:
   desc_en: "A red street lamp against a cumulonimbus: graphic composition, stormy sky"
   alt: "Réverbère rouge devant un nuage orageux"
   alt_en: "Red street lamp in front of a storm cloud"
+  camera: "Canon EOS 600D"
 
 IMG_5505.JPG:
   title: "Lanterne dans la nuit"
@@ -68,6 +74,7 @@ IMG_5505.JPG:
   desc_en: "A lit lantern against a black background: night photography, manual exposure"
   alt: "Lanterne de nuit sur fond sombre"
   alt_en: "Lantern at night against a dark background"
+  camera: "Canon EOS 600D"
 
 IMG_5713.JPG:
   title: "Cygne solitaire"
@@ -78,6 +85,7 @@ IMG_5713.JPG:
   desc_en: "A mute swan on a river: waterfowl on an overcast day"
   alt: "Cygne blanc sur l'eau par temps gris"
   alt_en: "White swan on the water on a grey day"
+  camera: "Canon EOS 600D"
 
 IMG_6024.JPG:
   title: "Grange alsacienne"
@@ -88,6 +96,7 @@ IMG_6024.JPG:
   desc_en: "An old wooden barn in a dandelion meadow: spring countryside"
   alt: "Grange en bois dans une prairie fleurie"
   alt_en: "Wooden barn in a flowering meadow"
+  camera: "Canon EOS 600D"
 
 IMG_6373.JPG:
   title: "Cigogne en marche"
@@ -98,3 +107,220 @@ IMG_6373.JPG:
   desc_en: "A white stork crossing a meadow: the emblem of Alsace, roaming free"
   alt: "Cigogne blanche marchant dans un pré"
   alt_en: "White stork walking in a meadow"
+  camera: "Canon EOS 600D"
+
+Mesange_bleue.jpg:
+  title: "Mésange bleue"
+  title_en: "Blue tit"
+  tags: "Faune · Automne"
+  tags_en: "Wildlife · Autumn"
+  desc: "Mésange bleue cachée dans les branches d'un saule, lumière dorée du matin : affût au téléobjectif"
+  desc_en: "A blue tit hidden in the branches of a willow, golden morning light: telephoto wildlife shot"
+  alt: "Mésange bleue perchée parmi les branches et les feuilles jaunes"
+  alt_en: "Blue tit perched among branches and yellow leaves"
+  camera: "Canon EOS R7"
+  lens: "EF-S55-250mm f/4-5.6 IS STM"
+  focal: "250 mm"
+  aperture: "f/5.6"
+  shutter: "1/320 s"
+  iso: 200
+
+Ouette_d_Egypte.jpg:
+  title: "Ouette d'Égypte"
+  title_en: "Egyptian goose"
+  tags: "Faune · Brume"
+  tags_en: "Wildlife · Mist"
+  desc: "Ouette d'Égypte seule au milieu d'un champ labouré, l'horizon noyé dans la brume de novembre"
+  desc_en: "A lone Egyptian goose in a ploughed field, the horizon lost in November mist"
+  alt: "Ouette d'Égypte dans un champ labouré par temps brumeux"
+  alt_en: "Egyptian goose in a ploughed field on a misty day"
+  camera: "Canon EOS R7"
+  lens: "EF-S55-250mm f/4-5.6 IS STM"
+  focal: "250 mm"
+  aperture: "f/5.6"
+  shutter: "1/400 s"
+  iso: 1600
+
+Envol_dans_la_brume.jpg:
+  title: "Envol dans la brume"
+  title_en: "Flight through the mist"
+  tags: "Faune · Paysage"
+  tags_en: "Wildlife · Landscape"
+  desc: "Corbeau planant au-dessus d'un champ de maïs fauché, arbres estompés par le brouillard : ambiance d'automne"
+  desc_en: "A crow gliding over a harvested cornfield, trees fading into the fog: an autumn mood"
+  alt: "Oiseau noir en vol au-dessus d'un champ, arbres dans le brouillard"
+  alt_en: "Black bird flying over a field, trees in the fog"
+  camera: "Canon EOS R7"
+  lens: "EF-S55-250mm f/4-5.6 IS STM"
+  focal: "250 mm"
+  aperture: "f/5.6"
+  shutter: "1/320 s"
+  iso: 800
+
+Corbeau_freux.jpg:
+  title: "Corbeau freux"
+  title_en: "Rook in flight"
+  tags: "Faune · Action"
+  tags_en: "Wildlife · Action"
+  desc: "Corbeau freux filant au ras d'un pré givré, une noix dans le bec : suivi en vol au téléobjectif"
+  desc_en: "A rook skimming over a frosty meadow with a walnut in its beak: in-flight tracking with a telephoto lens"
+  alt: "Corbeau freux en vol, une noix dans le bec"
+  alt_en: "Rook in flight carrying a walnut in its beak"
+  camera: "Canon EOS R7"
+  lens: "EF-S55-250mm f/4-5.6 IS STM"
+  focal: "250 mm"
+  aperture: "f/5.6"
+  shutter: "1/1000 s"
+  iso: 800
+
+Silhouette_dans_les_branches.jpg:
+  title: "Silhouette entre les branches"
+  title_en: "Silhouette through the branches"
+  tags: "Faune · Minimalisme"
+  tags_en: "Wildlife · Minimalism"
+  desc: "Oiseau en vol cadré à travers les branches floues d'un saule, ciel gris : premier plan flou volontaire"
+  desc_en: "A bird in flight framed through the blurred branches of a willow, grey sky: deliberately soft foreground"
+  alt: "Silhouette d'oiseau en vol derrière des branches floues"
+  alt_en: "Silhouette of a bird in flight behind blurred branches"
+  camera: "Canon EOS R7"
+  lens: "EF-S55-250mm f/4-5.6 IS STM"
+  focal: "250 mm"
+  aperture: "f/5.6"
+  shutter: "1/1000 s"
+  iso: 125
+
+Marrons_chauds.jpg:
+  title: "Marrons chauds"
+  title_en: "Roasted chestnuts"
+  tags: "Marché de Noël · Noir et blanc"
+  tags_en: "Christmas market · Black and white"
+  desc: "Locomotive à marrons au charbon de bois sur un marché de Noël alsacien : noir et blanc, lumière d'ambiance au 50 mm"
+  desc_en: "A charcoal chestnut roaster shaped like a locomotive at an Alsatian Christmas market: black and white, available light at 50 mm"
+  alt: "Stand de marrons chauds en forme de locomotive, la nuit"
+  alt_en: "Roasted chestnut stand shaped like a locomotive, at night"
+  camera: "Canon EOS R7"
+  lens: "EF50mm f/1.8 STM"
+  focal: "50 mm"
+  aperture: "f/1.8"
+  shutter: "1/200 s"
+  iso: 2500
+
+Facade_illuminee.jpg:
+  title: "Façade illuminée"
+  title_en: "Lit-up façade"
+  tags: "Marché de Noël · Nuit"
+  tags_en: "Christmas market · Night"
+  desc: "Fenêtres en arc habillées de guirlandes au-dessus de la foule du marché de Noël : noir et blanc nocturne"
+  desc_en: "Arched windows dressed in fairy lights above the Christmas market crowd: black and white at night"
+  alt: "Bâtiment aux fenêtres illuminées de guirlandes, foule en silhouette"
+  alt_en: "Building with windows lit by fairy lights, crowd in silhouette"
+  camera: "Canon EOS R7"
+  lens: "EF50mm f/1.8 STM"
+  focal: "50 mm"
+  aperture: "f/1.8"
+  shutter: "1/200 s"
+  iso: 1600
+
+Huitres.jpg:
+  title: "Bourriches d'huîtres"
+  title_en: "Crates of oysters"
+  tags: "Marché de Noël · Noir et blanc"
+  tags_en: "Christmas market · Black and white"
+  desc: "Étal d'huîtres sur un marché de Noël, guirlandes en bokeh à l'arrière-plan : faible profondeur de champ à f/1.8"
+  desc_en: "An oyster stall at a Christmas market, fairy lights as bokeh in the background: shallow depth of field at f/1.8"
+  alt: "Cagettes d'huîtres avec étiquettes de prix sur un étal"
+  alt_en: "Crates of oysters with price tags on a stall"
+  camera: "Canon EOS R7"
+  lens: "EF50mm f/1.8 STM"
+  focal: "50 mm"
+  aperture: "f/1.8"
+  shutter: "1/160 s"
+  iso: 1000
+
+Dinant_quais_de_Meuse.JPG:
+  title: "Quais de Meuse"
+  title_en: "Along the Meuse"
+  tags: "Urbain · Belgique"
+  tags_en: "Urban · Belgium"
+  desc: "Bateau de croisière amarré au pied des façades colorées de Dinant, vu depuis les hauteurs"
+  desc_en: "A river cruise boat moored below the colourful façades of Dinant, seen from above"
+  alt: "Bateau blanc sur la Meuse devant des façades colorées"
+  alt_en: "White boat on the Meuse in front of colourful façades"
+  camera: "Canon EOS 600D"
+  lens: "EF-S55-250mm f/4-5.6 IS STM"
+  focal: "250 mm"
+  aperture: "f/8"
+  shutter: "1/320 s"
+  iso: 100
+
+Dinant_villa.JPG:
+  title: "Villa au clocheton"
+  title_en: "Turreted villa"
+  tags: "Architecture · Belgique"
+  tags_en: "Architecture · Belgium"
+  desc: "Villa à colombages et flèche d'ardoise, adossée aux coteaux boisés de la vallée de la Meuse à Dinant"
+  desc_en: "A half-timbered villa with a slate spire, set against the wooded slopes of the Meuse valley in Dinant"
+  alt: "Villa blanche à tourelle pointue devant une colline boisée"
+  alt_en: "White villa with a pointed turret in front of a wooded hill"
+  camera: "Canon EOS 600D"
+  lens: "EF-S55-250mm f/4-5.6 IS STM"
+  focal: "155 mm"
+  aperture: "f/8"
+  shutter: "1/250 s"
+  iso: 250
+
+Dinant_vallee_de_la_Meuse.JPG:
+  title: "Vallée de la Meuse"
+  title_en: "Meuse valley"
+  tags: "Paysage · Belgique"
+  tags_en: "Landscape · Belgium"
+  desc: "Les toits de Dinant et la Meuse vus d'en haut, le viaduc autoroutier en fond de vallée"
+  desc_en: "The rooftops of Dinant and the Meuse seen from above, with the motorway viaduct across the valley"
+  alt: "Vue aérienne de Dinant au bord de la Meuse, collines boisées et viaduc"
+  alt_en: "Elevated view of Dinant on the Meuse, wooded hills and a viaduct"
+  camera: "Canon EOS 600D"
+  lens: "EF-S55-250mm f/4-5.6 IS STM"
+  focal: "55 mm"
+  aperture: "f/8"
+  shutter: "1/160 s"
+  iso: 100
+
+BMW_F900XR.JPG:
+  camera: "Canon EOS 600D"
+  lens: "EF-S55-250mm f/4-5.6 IS STM"
+  focal: "250 mm"
+  aperture: "f/10"
+  shutter: "1/125 s"
+  iso: 1600
+
+Dinant_BEL.JPG:
+  camera: "Canon EOS 600D"
+  lens: "EF-S55-250mm f/4-5.6 IS STM"
+  focal: "55 mm"
+  aperture: "f/8"
+  shutter: "1/200 s"
+  iso: 100
+
+Lavande.JPG:
+  camera: "Canon EOS 600D"
+  lens: "EF-S55-250mm f/4-5.6 IS STM"
+  focal: "250 mm"
+  aperture: "f/11"
+  shutter: "1/1000 s"
+  iso: 2000
+
+"Lézard_des_murailles .JPG":
+  camera: "Canon EOS 600D"
+  lens: "EF50mm f/1.8 STM"
+  focal: "50 mm"
+  aperture: "f/1.8"
+  shutter: "1/2000 s"
+  iso: 100
+
+Pavillon_Frédéric_Salle.JPG:
+  camera: "Canon EOS 600D"
+  lens: "EF-S18-55mm f/3.5-5.6 IS II"
+  focal: "18 mm"
+  aperture: "f/8"
+  shutter: "1/160 s"
+  iso: 100
