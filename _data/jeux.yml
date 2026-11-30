@@ -57,4 +57,6 @@ hors_steam:
 # _data/steam.json ni dans le code source du site.
 # Attention : cette liste est visible dans le dépôt public. Pour ne laisser aucune trace,
 # mettre les appids dans le secret GitHub STEAM_MASQUES (séparés par des virgules) à la place.
-masques: []
+masques:
+  - 2291680   # The Arrogant Kaiju Princess and The Detective Servant
+  - 3173560   # Anomalous Coffee Machine
