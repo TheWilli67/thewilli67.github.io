@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-04",
  "games": [
   {
    "appid": 582010,
@@ -333,6 +333,16 @@
    "ach": null
   },
   {
+   "appid": 2483190,
+   "name": "Forza Horizon 6",
+   "minutes": 803,
+   "last": 1796340685,
+   "ach": [
+    20,
+    57
+   ]
+  },
+  {
    "appid": 431960,
    "name": "Wallpaper Engine",
    "minutes": 758,
@@ -410,16 +420,6 @@
    "ach": [
     9,
     52
-   ]
-  },
-  {
-   "appid": 2483190,
-   "name": "Forza Horizon 6",
-   "minutes": 535,
-   "last": 1795647781,
-   "ach": [
-    18,
-    57
    ]
   },
   {
