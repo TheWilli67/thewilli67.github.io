@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "games": [
   {
    "appid": 582010,
@@ -249,6 +249,16 @@
    ]
   },
   {
+   "appid": 2483190,
+   "name": "Forza Horizon 6",
+   "minutes": 1167,
+   "last": 1796422914,
+   "ach": [
+    27,
+    57
+   ]
+  },
+  {
    "appid": 2660460,
    "name": "Aviassembly",
    "minutes": 1106,
@@ -331,16 +341,6 @@
    "minutes": 817,
    "last": 1757947383,
    "ach": null
-  },
-  {
-   "appid": 2483190,
-   "name": "Forza Horizon 6",
-   "minutes": 803,
-   "last": 1796340685,
-   "ach": [
-    20,
-    57
-   ]
   },
   {
    "appid": 431960,
