@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "games": [
   {
    "appid": 582010,
@@ -229,6 +229,16 @@
    ]
   },
   {
+   "appid": 2483190,
+   "name": "Forza Horizon 6",
+   "minutes": 1271,
+   "last": 1796560866,
+   "ach": [
+    28,
+    57
+   ]
+  },
+  {
    "appid": 2592160,
    "name": "Dispatch",
    "minutes": 1265,
@@ -246,16 +256,6 @@
    "ach": [
     85,
     113
-   ]
-  },
-  {
-   "appid": 2483190,
-   "name": "Forza Horizon 6",
-   "minutes": 1167,
-   "last": 1796422914,
-   "ach": [
-    27,
-    57
    ]
   },
   {
