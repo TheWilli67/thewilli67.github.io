@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "games": [
   {
    "appid": 582010,
@@ -209,6 +209,16 @@
    ]
   },
   {
+   "appid": 2483190,
+   "name": "Forza Horizon 6",
+   "minutes": 1425,
+   "last": 1796577688,
+   "ach": [
+    29,
+    57
+   ]
+  },
+  {
    "appid": 244210,
    "name": "Assetto Corsa",
    "minutes": 1348,
@@ -229,16 +239,6 @@
    ]
   },
   {
-   "appid": 2483190,
-   "name": "Forza Horizon 6",
-   "minutes": 1271,
-   "last": 1796560866,
-   "ach": [
-    28,
-    57
-   ]
-  },
-  {
    "appid": 2592160,
    "name": "Dispatch",
    "minutes": 1265,
@@ -251,10 +251,10 @@
   {
    "appid": 4572120,
    "name": "Dirt Clicker",
-   "minutes": 1212,
-   "last": 1794404945,
+   "minutes": 1255,
+   "last": 1796580577,
    "ach": [
-    85,
+    112,
     113
    ]
   },
