@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-13",
  "games": [
   {
    "appid": 582010,
@@ -211,8 +211,8 @@
   {
    "appid": 2483190,
    "name": "Forza Horizon 6",
-   "minutes": 1566,
-   "last": 1796859536,
+   "minutes": 1686,
+   "last": 1797186297,
    "ach": [
     29,
     57
