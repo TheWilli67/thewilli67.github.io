@@ -169,6 +169,16 @@
    ]
   },
   {
+   "appid": 2483190,
+   "name": "Forza Horizon 6",
+   "minutes": 2250,
+   "last": 1797426078,
+   "ach": [
+    34,
+    57
+   ]
+  },
+  {
    "appid": 761890,
    "name": "Albion Online",
    "minutes": 2163,
@@ -176,16 +186,6 @@
    "ach": [
     27,
     154
-   ]
-  },
-  {
-   "appid": 2483190,
-   "name": "Forza Horizon 6",
-   "minutes": 2153,
-   "last": 1797378351,
-   "ach": [
-    32,
-    57
    ]
   },
   {
