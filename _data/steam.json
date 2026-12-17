@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "games": [
   {
    "appid": 582010,
@@ -171,8 +171,8 @@
   {
    "appid": 2483190,
    "name": "Forza Horizon 6",
-   "minutes": 2250,
-   "last": 1797426078,
+   "minutes": 2253,
+   "last": 1797455722,
    "ach": [
     34,
     57
@@ -684,6 +684,16 @@
    "ach": [
     3,
     80
+   ]
+  },
+  {
+   "appid": 5458740,
+   "name": "Data Center Tycoon",
+   "minutes": 112,
+   "last": 1797463066,
+   "ach": [
+    19,
+    53
    ]
   },
   {
