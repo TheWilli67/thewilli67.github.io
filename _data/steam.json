@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "games": [
   {
    "appid": 582010,
@@ -463,6 +463,16 @@
    ]
   },
   {
+   "appid": 5458740,
+   "name": "Data Center Tycoon",
+   "minutes": 390,
+   "last": 1797635723,
+   "ach": [
+    38,
+    53
+   ]
+  },
+  {
    "appid": 2709570,
    "name": "Supermarket Together",
    "minutes": 379,
@@ -684,16 +694,6 @@
    "ach": [
     3,
     80
-   ]
-  },
-  {
-   "appid": 5458740,
-   "name": "Data Center Tycoon",
-   "minutes": 112,
-   "last": 1797463066,
-   "ach": [
-    19,
-    53
    ]
   },
   {
