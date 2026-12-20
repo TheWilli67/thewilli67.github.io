@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "games": [
   {
    "appid": 582010,
@@ -465,8 +465,8 @@
   {
    "appid": 5458740,
    "name": "Data Center Tycoon",
-   "minutes": 390,
-   "last": 1797635723,
+   "minutes": 424,
+   "last": 1797685636,
    "ach": [
     38,
     53
