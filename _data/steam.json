@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "games": [
   {
    "appid": 582010,
@@ -286,6 +286,16 @@
    "ach": null
   },
   {
+   "appid": 5458740,
+   "name": "Data Center Tycoon",
+   "minutes": 941,
+   "last": 1797799069,
+   "ach": [
+    50,
+    53
+   ]
+  },
+  {
    "appid": 444090,
    "name": "Paladins",
    "minutes": 941,
@@ -460,16 +470,6 @@
    "ach": [
     5,
     11
-   ]
-  },
-  {
-   "appid": 5458740,
-   "name": "Data Center Tycoon",
-   "minutes": 424,
-   "last": 1797685636,
-   "ach": [
-    38,
-    53
    ]
   },
   {
